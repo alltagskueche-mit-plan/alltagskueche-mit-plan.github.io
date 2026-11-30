@@ -2,6 +2,21 @@
   "hinweis": "Quelle für die Seite /reels/. Neuestes Reel oben (höhere Nummer bzw. späteres Datum). Siehe README-reels.md im Repo-Wurzelverzeichnis.",
   "reels": [
     {
+      "nr": 8,
+      "titel": "Woran ist dein Meal Prep zuletzt gescheitert?",
+      "slug": "abc-frage",
+      "datum": "2026-12-03",
+      "datum_anzeige": "Reel vorgesehen für den 3. Dezember 2026",
+      "beschreibung": "A: Fünfmal dasselbe. B: Keine Zeit am Sonntag. C: Am Mittwoch war alles hin. Schreib A, B oder C in die Kommentare.",
+      "bild": "../assets/img/reels/plan-08-abc-frage.jpg",
+      "bild_webp": "../assets/img/reels/plan-08-abc-frage.webp",
+      "bild_breite": 800,
+      "bild_hoehe": 1200,
+      "bild_alt": "Standbild aus dem Reel „Woran ist dein Meal Prep zuletzt gescheitert?“: Blick in den Kühlschrank, darüber der Text „Woran ist dein Meal Prep zuletzt gescheitert?“",
+      "bildnachweis": "Standbild (0:00) aus dem Reel „Woran ist dein Meal Prep zuletzt gescheitert?“. Video: Zakaria HANIF, „Organizing fresh produce in refrigerator“, Pexels 35095287, Lizenz Free (pexels.com/license). Text und Monogramm: Hanna Weidinger / Alltagsküche mit Plan.",
+      "plan_url": "../plan/abc-frage/"
+    },
+    {
       "nr": 7,
       "titel": "90 Minuten am Sonntag — nicht der ganze Tag.",
       "slug": "90-minuten-sonntag",

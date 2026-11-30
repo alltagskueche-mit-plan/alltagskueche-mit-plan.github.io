@@ -2,6 +2,36 @@
   "hinweis": "Quelle für die Seite /reels/. Neuestes Reel oben (höhere Nummer bzw. späteres Datum). Siehe README-reels.md im Repo-Wurzelverzeichnis.",
   "reels": [
     {
+      "nr": 7,
+      "titel": "90 Minuten am Sonntag — nicht der ganze Tag.",
+      "slug": "90-minuten-sonntag",
+      "datum": "2026-11-29",
+      "datum_anzeige": "Reel vorbereitet · Plan Nr. 7",
+      "beschreibung": "Ofen, Topf, Getreide und Einsortieren laufen nebeneinander – 90 Minuten am Sonntag, nicht der ganze Tag.",
+      "bild": "../assets/img/reels/plan-07-90-minuten.jpg",
+      "bild_webp": "../assets/img/reels/plan-07-90-minuten.webp",
+      "bild_breite": 800,
+      "bild_hoehe": 1200,
+      "bild_alt": "Standbild aus dem Reel „90 Minuten am Sonntag — nicht der ganze Tag.“: Sanduhr, darüber der Text „90 Minuten am Sonntag — nicht der ganze Tag.“",
+      "bildnachweis": "Standbild (0:00) aus dem Reel „90 Minuten am Sonntag“. Video: ZAMMIT Richard, „Elegant hourglass measuring time indoors“, Pexels 35590093, Lizenz Free (pexels.com/license). Text und Monogramm: Hanna Weidinger / Alltagsküche mit Plan.",
+      "plan_url": "../plan/90-minuten-sonntag/"
+    },
+    {
+      "nr": 6,
+      "titel": "Feierabend. Eine Pfanne. Kein zweites Brett.",
+      "slug": "eine-pfanne",
+      "datum": "2026-12-01",
+      "datum_anzeige": "Reel vorgesehen für den 1. Dezember 2026",
+      "beschreibung": "Gemüse schneiden, Reis vom Sonntag dazu, fertig. Am Ende wartet nur eine Pfanne auf den Abwasch.",
+      "bild": "../assets/img/reels/plan-06-eine-pfanne.jpg",
+      "bild_webp": "../assets/img/reels/plan-06-eine-pfanne.webp",
+      "bild_breite": 800,
+      "bild_hoehe": 1200,
+      "bild_alt": "Standbild aus dem Reel „Feierabend. Eine Pfanne. Kein zweites Brett.“: Gemüse in einer Pfanne, darüber der Text „Feierabend. Eine Pfanne. Kein zweites Brett.“",
+      "bildnachweis": "Standbild (0:00) aus dem Reel „Feierabend, eine Pfanne“. Video: Ivan Georgiev, „A person stirring a pan with vegetables and meat“, Pexels 27754666, Lizenz Free (pexels.com/license). Text und Monogramm: Hanna Weidinger / Alltagsküche mit Plan.",
+      "plan_url": "../plan/eine-pfanne/"
+    },
+    {
       "nr": 5,
       "titel": "Keine Mikrowelle im Büro. Trotzdem etwas Vernünftiges essen.",
       "slug": "lunch-ohne-mikrowelle",
